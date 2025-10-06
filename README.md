@@ -1,27 +1,49 @@
-# LoginPage
+# 🖥️ Exemplo de Página de Login em Angular
+![Angular](https://img.shields.io/badge/Angular-red?style=for-the-badge&logo=angular)
+![TypeScript](https://img.shields.io/badge/typescript-D4FAFF?style=for-the-badge&logo=typescript)
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
 
-## Development server
+<p align="center">
+    <img src="./.github/login.png" alt="Exemplo de imagem" width="400px">
+    <img src="./.github/cadastro.png" alt="Exemplo de imagem" width="400px">
+</p>
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+### 📌 Sobre
 
-## Code scaffolding
+Este projeto é um aplicativo simples de **Login** e **Cadastro**, criado como parte do meu processo de aprendizado com **Angular**, **TypeScript**.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+### 🚀 Começando
 
-## Build
+Aqui está como executar o projeto localmente.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+### ✅ Pré-requisitos
 
-## Running unit tests
+Ferramentas necessárias para rodar o projeto:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- [NodeJS](https://github.com/)
+- [Git 2](https://github.com)
+- [Angular CLI](https://angular.io/cli)
 
-## Running end-to-end tests
+### 📥 Clonando o repositório
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+```bash
+git clone https://github.com/liedsoon/login-page-front.git
+```
 
-## Further help
+### ▶️ Iniciando o projeto
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+cd project-name
+npm run start
+```
+
+### 📍 Rotas da Aplicação
+
+Abaixo estão as principais rotas da aplicação e suas funcionalidades:
+​
+| route               | description                                          
+|----------------------|-----------------------------------------------------
+| <kbd>/signup</kbd>     |Página de cadastro
+| <kbd>/login</kbd>     | Página de login
+| <kbd>/user</kbd>     | Página protegida, acessível apenas para usuários logados
+
